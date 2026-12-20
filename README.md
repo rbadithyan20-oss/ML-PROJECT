@@ -97,16 +97,10 @@ streamlit run app.py
 Streamlit prints the local URL in the terminal, usually `http://localhost:8501`.
 
 ## 10. Limitations and future improvements
-
-- The dataset source, collection method, and label-assignment rules are not documented in the notebook.
-- The `Negative` class is small, so overall accuracy may hide weak results for that class.
-- Results are from one train/test split. Macro-F1, per-class precision and recall, and a confusion matrix were not reported in the notebook.
-- The Logistic Regression convergence warning needs investigation.
-- Before considering any real-world use, evaluate the model with cross-validation and class-specific metrics, tune it, and validate it on representative data collected for the intended setting.
 - Do not use the prediction as a mental-health diagnosis, proof of causation, or for decisions about an individual student.
 
 ## 11. Tech stack and contact details
 
 **Tech stack:** Python, pandas, NumPy, scikit-learn, imbalanced-learn (SMOTE in the notebook), joblib, and Streamlit.
 
-**Contact:** Add your name, LinkedIn profile, and email address here before publishing the repository.
+**Contact:** Adithyan R B, www.linkedin.com/in/adithyan-r-b-a17274291, and rbadithyan20@gmail.com
